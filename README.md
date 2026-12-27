@@ -4,10 +4,12 @@
 
 | Скачать | Версия | Как установить |
 | --- | --- | --- |
-| [**Windows x64 · EXE**](https://github.com/fapcheck/clipka-releases/releases/download/windows-v0.1.29/CLIPKA-0.1.29-Windows-x64-Setup.exe) | 0.1.29 | Запустите установщик и откройте CLIPKA из меню «Пуск». |
+| [**Windows x64 · EXE**](https://github.com/fapcheck/clipka-releases/releases/download/windows-v0.1.29-r2/CLIPKA-0.1.29-r2-Windows-x64-Setup.exe) | 0.1.29, сборка 2 | Запустите установщик и откройте CLIPKA из меню «Пуск». |
 | [**macOS · DMG**](https://github.com/fapcheck/clipka-releases/releases/download/macos-v0.1.20/CLIPKA-0.1.20-macOS-Universal.dmg) | 0.1.20 | Откройте образ, перенесите CLIPKA в «Программы». Подходит для Apple Silicon и Intel. |
 
 [Все версии и контрольные суммы](https://github.com/fapcheck/clipka-releases/releases) · [Установка и первый запуск](GUIDE.md)
+
+**Обновление для Windows.** Если у вас уже стоит 0.1.29, скачайте установщик с `r2` в имени и [переустановите приложение](GUIDE.md#установка). В новой сборке теги, которые встречаются только у скрытых записей, больше не попадают в общие подсказки и обычный экспорт. Если сохранить последние изменения при выходе не удалось, CLIPKA предложит остаться и повторить сохранение.
 
 Выпуски для двух систем отличаются. На Mac доступна более ранняя сборка без паузы из настроек и новой панели просмотра. Установщик для Windows без цифровой подписи. Версия для Mac собрана без сертификата Developer ID и нотариализации Apple. Система может заблокировать запуск.
 
